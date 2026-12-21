@@ -1,0 +1,21 @@
+# Angelo Quiambao
+
+I’m an AI GTM Engineer and a former BDR. I started building AI agents while I was carrying a quota. I still think it’s pretty tough to automate something you haven’t done well yourself.
+
+These days I work on inbound qualification, outbound, pipeline reporting and customer expansion. I use Python and SQL alongside Clay, Relevance AI and Salesforce.
+
+## A few things you can try
+
+[**GTM starter skills**](https://github.com/AngeloGTM24/gtm-starter-skills) is a personal project built with AI assistance. The examples are fictional and run without a CRM connection.
+
+- [**Check a pipeline claim in Python**](https://github.com/AngeloGTM24/gtm-starter-skills/tree/main/pipeline-check). Change a missing estimate to a recorded zero and the same pipeline claim goes from unsupported to valid. The [tests](https://github.com/AngeloGTM24/gtm-starter-skills/blob/main/pipeline-check/test_check_claim.py) cover missing amounts, repeated inputs and claims about revenue or attribution.
+- [**What can I claim?**](https://github.com/AngeloGTM24/gtm-starter-skills/blob/main/check-a-pipeline-claim/SKILL.md) gives an AI assistant a way to check the wording of a results update. Try removing the number of meetings held. Does the answer still distinguish booked meetings from conversations that happened?
+- [**Should I automate this?**](https://github.com/AngeloGTM24/gtm-starter-skills/blob/main/should-i-automate-this/SKILL.md) helps you pick a small first test. Try a meeting recap where nobody has actually agreed to own the next step.
+
+## More about me
+
+I developed the 7 Layers of Agentic Outbound and have shared my work on GTM Vault and RevGenius.
+
+Always happy to talk GTM engineering, AI agents and pipeline generation. You might get some unsolicited golf advice too :)
+
+[Connect on LinkedIn](https://www.linkedin.com/in/angelo-quiambao/)
