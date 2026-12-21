@@ -10,7 +10,7 @@ These days I work on inbound qualification, outbound, pipeline reporting and cus
 
 [**GTM starter skills**](https://github.com/AngeloGTM24/gtm-starter-skills) is a personal project built with AI assistance. The examples are fictional and run without a CRM connection.
 
-- [**Check a pipeline claim in Python**](https://github.com/AngeloGTM24/gtm-starter-skills/tree/main/pipeline-check). Change a missing estimate to a recorded zero and the same pipeline claim goes from unsupported to valid. The [tests](https://github.com/AngeloGTM24/gtm-starter-skills/blob/main/pipeline-check/test_check_claim.py) cover missing amounts, repeated inputs and claims about revenue or attribution.
+- [**Check a pipeline claim in Python**](https://github.com/AngeloGTM24/gtm-starter-skills/tree/main/pipeline-check). Compare a missing estimate with a confirmed zero. The checker shows when you can report a total and when you only have a subtotal. The [tests](https://github.com/AngeloGTM24/gtm-starter-skills/blob/main/pipeline-check/test_check_claim.py) cover missing amounts, repeated inputs and claims about revenue or attribution.
 - [**What can I claim?**](https://github.com/AngeloGTM24/gtm-starter-skills/blob/main/check-a-pipeline-claim/SKILL.md) gives an AI assistant a way to check the wording of a results update. Try removing the number of meetings held. Does the answer still distinguish booked meetings from conversations that happened?
 - [**Should I automate this?**](https://github.com/AngeloGTM24/gtm-starter-skills/blob/main/should-i-automate-this/SKILL.md) helps you pick a small first test. Try a meeting recap where nobody has actually agreed to own the next step.
 
