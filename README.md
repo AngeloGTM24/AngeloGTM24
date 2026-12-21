@@ -4,6 +4,8 @@ I’m an AI GTM Engineer and a former BDR. I started building AI agents while I 
 
 I helped roll out Clay as a BDR about three months before I moved into AI GTM Operations. One of the first things I used it for on my own book was finding new hires at accounts I covered. What I learned there and in Clay University eventually led me to build my own Python CLI for Clay with AI coding tools.
 
+I built an outbound agent for my own book of business and a prospecting copilot for our account executives.
+
 These days I work on inbound qualification, outbound, pipeline reporting and customer expansion. I use Python and SQL alongside Relevance AI, Clay and Salesforce.
 
 ## A few things you can try
@@ -16,7 +18,7 @@ These days I work on inbound qualification, outbound, pipeline reporting and cus
 
 ## More about me
 
-I developed the 7 Layers of Agentic Outbound and taught it to other GTM builders in the Relevance AI community. I’ve also shared my work on GTM Vault and RevGenius.
+I walked fellow GTM builders through my 7 Layers of Agentic Outbound in a session with the Relevance AI community. I’ve also shared my work on GTM Vault and RevGenius.
 
 Always happy to talk GTM engineering, AI agents and pipeline generation. You might get some unsolicited golf advice too :)
 
